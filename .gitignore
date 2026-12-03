@@ -1,0 +1,10 @@
+# Environment variables
+.env
+
+# Backup files
+backups/*
+!backups/.gitkeep
+
+# Log files
+logs/*
+!logs/.gitkeep
