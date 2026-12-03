@@ -6,5 +6,5 @@ backups/*
 !backups/.gitkeep
 
 # Log files
-# logs/*
-# !logs/.gitkeep
+logs/*
+!logs/.gitkeep
